@@ -1,4 +1,4 @@
 package br.com.eduuardo1st.conversordemoedas.model;
 
-public class Moeda {
+public record Moeda (String base_code, String target_code, double conversion_rate) {
 }
